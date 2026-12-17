@@ -1,96 +1,120 @@
-# ✍️ BlogCraft
+# Lyra
 
-A modern, responsive blog website built with **React** and **Vite**.
+> **Every Story Deserves to Be Heard.**  
+> *Think Freely. Write Boldly. Inspire Always.*
 
-## ✨ Features
+## About the Project
 
-- **Featured Hero Post** to highlight top articles
-- **Search & Category Filtering** (`All`, `Tech`, `AI & ML`, `Lifestyle`, `Design`)
-- **Full Article Reader Modal** with reading time, likes, and live comments
-- **Write a Post Modal** to publish new articles directly to the feed
-- **Dark / Light Mode** toggle
-- **Newsletter Subscription** footer
+**Lyra** is a modern blogging platform developed using React, designed to bring creativity, knowledge, and storytelling together in one digital space.
 
-## 🛠️ Tech Stack
+It provides an engaging environment for discovering articles, exploring different perspectives, and sharing meaningful content. With a focus on simplicity, intuitive navigation, and a seamless user experience, Lyra creates a space where every idea has the opportunity to become a story.
 
-- **Frontend:** React (JSX)
-- **Build Tool:** Vite
-- **Linting:** ESLint
+More than just a blogging website, Lyra represents a platform for creativity, knowledge, and self-expression.
 
-## 📁 Project Structure
+## Key Features
+
+- **Modern User Interface:** Clean, elegant, and user-friendly design.
+- **Blog Exploration:** Discover and explore articles across different topics.
+- **Intuitive Navigation:** Simple and seamless browsing experience.
+- **Responsive Design:** Adaptable to desktop, tablet, and mobile devices.
+- **Component-Based Architecture:** Reusable and maintainable React components.
+- **Scalable Structure:** Organized foundation for future development.
+
+## Technology Stack
+
+| Technology | Purpose |
+| :--- | :--- |
+| **React.js** | Frontend development |
+| **JavaScript (ES6+)** | Application functionality |
+| **HTML5** | Website structure |
+| **CSS3** | Styling and responsive layouts |
+
+## Project Structure
 
 ```text
-BlogCraft/
+Lyra/
 ├── public/
-│   └── favicon.svg
 ├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.jsx
 │   └── main.jsx
-├── .gitignore
-├── eslint.config.js
 ├── index.html
 ├── package.json
-├── package-lock.json
-├── README.md
-└── vite.config.js
+└── README.md
 ```
 
-## 🚀 Getting Started
-
-Follow these steps to run **BlogCraft** locally on your machine.
+## Installation and Setup
 
 ### Prerequisites
 
-Make sure you have the following installed:
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- **npm** (included with Node.js)
-- [Git](https://git-scm.com/)
+- **Node.js**
+- **npm**
+- **Visual Studio Code**
 
-### Installation & Setup
+### Steps
 
-1. **Clone the repository (if pulling from GitHub):**
+1. **Clone the Repository**
    ```bash
-   git clone [https://github.com/your-username/blogcraft.git](https://github.com/your-username/blogcraft.git)
+   git clone [https://github.com/Hemalatha217/Blog_Craft.git](https://github.com/Hemalatha217/Blog_Craft.git)
    ```
 
-2. **Navigate into the project folder:**
+2. **Navigate to the Project**
    ```bash
-   cd BlogCraft
+   cd lyra
    ```
 
-3. **Install dependencies:**
+3. **Install Dependencies**
    ```bash
    npm install
    ```
 
-4. **Start the development server:**
+4. **Start the Development Server**
    ```bash
    npm run dev
    ```
-   Open the local URL shown in your terminal (usually `http://localhost:5173`) to view the app.
 
-### Build for Production
+5. **Open in Browser**
+   Visit the local development URL displayed in your terminal.
 
-To create an optimized production build:
-```bash
-npm run build
-```
+## Project Objectives
 
-To preview the production build locally:
-```bash
-npm run preview
-```
+- Develop a modern blogging platform using React.
+- Implement component-based application architecture.
+- Create an intuitive and responsive user interface.
+- Improve frontend development and problem-solving skills.
+- Build a maintainable and scalable web application.
 
-## 📝 Usage
+## Future Enhancements
 
-- Click on any article card to open the full reader view, like the post, or leave a comment.
-- Use the search bar and category tabs to filter posts in real time.
-- Click **Write a Post** to create and publish a new article directly into the feed.
-- Use the theme toggle in the navigation bar to switch between light and dark modes.
+- User registration and authentication.
+- Create, edit, and delete blog posts.
+- Like and bookmark functionality.
+- Comments and discussion features.
+- Advanced search and category filtering.
+- Admin dashboard and content management.
+- Backend and database integration.
+- Personalized article recommendations.
 
-## 🤝 Contributing
+## Application Preview
 
-Contributions are welcome! Feel free to fork the repository, create a new branch, and submit a pull request.
+*Add screenshots of your actual website.*
 
-## 📄 License
+![Lyra Homepage](screenshots/homepage.png)
+![Lyra Blog Page](screenshots/blogs.png)
 
-This project is open source and available under the [MIT License](LICENSE).
+## Project Information
+
+| Category | Details |
+| :--- | :--- |
+| **Project Name** | Lyra |
+| **Project Type** | Blogging Platform |
+| **Domain** | Web Development |
+| **Frontend Framework** | React.js |
+| **Programming Language** | JavaScript |
+
+## License
+
+This project is developed for educational and portfolio purposes.
